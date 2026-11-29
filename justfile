@@ -598,6 +598,7 @@ test-probe-payments: && clean
 # Print setup info
 [group("info")]
 info:
+  @echo "explorer: http://localhost:13001"
   @echo "rtl: http://localhost:13000 (password: rtl)"
   @echo "farid mint: http://localhost:14338/v1/info"
   @echo "{{BOLD + BLACK + BG_WHITE + UNDERLINE}}# lightning-regtest-setup-devel{{NORMAL}}"
